@@ -1,0 +1,10 @@
+{
+  "name": "customplayer-local-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local Node.js replacement for the CustomPlayer demo API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
