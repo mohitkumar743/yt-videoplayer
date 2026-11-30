@@ -5,7 +5,9 @@ const crypto = require('node:crypto');
 const { URL } = require('node:url');
 
 const PORT = Number(process.env.PORT) || 3000;
-const HOST = process.env.HOST || '127.0.0.1';
+// Render routes traffic to the service through its public interface. Binding
+// to loopback makes the process healthy locally but invisible to Render.
+const HOST = process.env.HOST || '0.0.0.0';
 const ROOT = __dirname;
 const TOKEN_TTL_SECONDS = 10 * 60;
 const WALKTHROUGH_VIDEO_ID = process.env.WALKTHROUGH_VIDEO_ID || '97HbX-e1ix4';
